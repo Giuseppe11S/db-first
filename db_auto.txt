@@ -1,0 +1,13 @@
+
+Tabella per gestione auto usate di una concessionaria per auto
+
+CARS
+
+ID                     INTERGER       -- UNIQUE, NOTNULL, AUTOINCREMENT, INDEX --PRIMARY KEY 
+BRAND                  VARCHAR(50)    -- NOTNULL
+MODEL                  VARCHAR(50)    -- NOTNULL, INDEX
+YEAR                   YEAR           -- NOTNULL
+KM                     INTERGER       -- NOTNULL, 
+ENGINE_TYPE            VARCHAR(20)    -- NOTNULL,
+COLOR                  VARCHAR(30)    -- NOTNULL,
+PRICE                  DECIMAL(10,2)  -- NOTNULL 
